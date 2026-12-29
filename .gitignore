@@ -1,0 +1,20 @@
+# Visual Studio build outputs & caches
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.user
+*.useroscache
+*.sln.docstates
+*.DotSettings.user
+*.publishproj
+TestResults/
+
+# Keep Kcalisto database scripts and LocalDB file
+!Database/
+!Database/*.sql
+!Database/KcalistoDb.mdf
+
+# Ignore LocalDB transaction log (regenerated on attach if needed)
+Database/*.ldf
+Database/*_log.ldf
